@@ -1,0 +1,11 @@
+streamlit
+google-generativeai
+python-dotenv
+PyPDF2
+scikit-learn
+numpy
+flask
+python-dotenv
+SpeechRecognition
+pywin32
+pyaudio
